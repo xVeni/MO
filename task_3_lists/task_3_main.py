@@ -60,6 +60,10 @@ def main() -> None:
             relu_result
         ])
 
+    results.append([])
+    results.append(["list", "Генерация через list самая медленная (O(n^2)), так как проверка 'if number not in result' занимает O(n) времени для каждого элемента."])
+    results.append(["set", "Генерация через set быстрее (O(n)), так как проверка наличия элемента в хеш-таблице занимает в среднем O(1) времени."])
+    results.append(["numpy", "Генерация через numpy очень быстрая, так как использует оптимизированные операции на C."])
 
     write_list_in_file("results.csv", results)
 
