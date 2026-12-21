@@ -1,0 +1,14 @@
+{
+  "dim": 768,
+  "metric": "ip",
+  "normalized": true,
+  "num_vectors": 3781,
+  "num_chunks": 3781,
+  "repo_id": "Quakeer444/Kasya-embed-150M",
+  "chunk_size": 600,
+  "chunk_overlap": 120,
+  "num_pages": 571,
+  "embed_time_s": 17.573,
+  "device": "cuda",
+  "dtype": "fp16"
+}

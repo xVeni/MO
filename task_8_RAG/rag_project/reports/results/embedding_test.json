@@ -1,0 +1,216 @@
+{
+  "hardware": {
+    "pytorch_version": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "device_count": 1,
+    "gpu_name": "NVIDIA GeForce RTX 4060",
+    "vram_total_mb": 8187.4,
+    "vram_free_mb": 7107.0,
+    "bf16_supported": true
+  },
+  "repo_id": "Quakeer444/Kasya-embed-150M",
+  "local_dir": "C:\\Users\\mxapr\\OneDrive\\Рабочий стол\\homework\\MO\\task_8_RAG\\rag_project\\models\\kasya-embed-150m",
+  "download_time_first_s": 260.662,
+  "download_time_cached_s": 0.0,
+  "total_size_mb": 859.54,
+  "files": [
+    {
+      "name": ".cache\\huggingface\\.gitignore",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\CACHEDIR.TAG",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\.gitattributes.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\1_Pooling\\config.json.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\2_Dense\\config.json.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\2_Dense\\model.safetensors.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\config.json.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\config_sentence_transformers.json.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\LICENSE.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\model.fp16.safetensors.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\model.safetensors.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\modules.json.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\README.md.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\sentence_bert_config.json.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\special_tokens_map.json.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\tokenizer.json.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\download\\tokenizer_config.json.metadata",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".cache\\huggingface\\trees\\852321007b9259b88526f6146ca6ed85a1acf139.json",
+      "size_mb": 0.0
+    },
+    {
+      "name": ".gitattributes",
+      "size_mb": 0.0
+    },
+    {
+      "name": "1_Pooling\\config.json",
+      "size_mb": 0.0
+    },
+    {
+      "name": "2_Dense\\config.json",
+      "size_mb": 0.0
+    },
+    {
+      "name": "2_Dense\\model.safetensors",
+      "size_mb": 2.25
+    },
+    {
+      "name": "config.json",
+      "size_mb": 0.0
+    },
+    {
+      "name": "config_sentence_transformers.json",
+      "size_mb": 0.0
+    },
+    {
+      "name": "LICENSE",
+      "size_mb": 0.01
+    },
+    {
+      "name": "model.fp16.safetensors",
+      "size_mb": 284.23
+    },
+    {
+      "name": "model.safetensors",
+      "size_mb": 568.46
+    },
+    {
+      "name": "modules.json",
+      "size_mb": 0.0
+    },
+    {
+      "name": "README.md",
+      "size_mb": 0.02
+    },
+    {
+      "name": "sentence_bert_config.json",
+      "size_mb": 0.0
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size_mb": 0.0
+    },
+    {
+      "name": "tokenizer.json",
+      "size_mb": 4.53
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size_mb": 0.02
+    }
+  ],
+  "device_used": "cuda",
+  "dtype_used": "fp16",
+  "load_time_s": 1.174,
+  "param_count": 149604864,
+  "embedding_dim": 768,
+  "config_max_position_embeddings": 8192,
+  "configured_max_seq_length": 2048,
+  "has_nan": false,
+  "has_inf": false,
+  "query_l2_norms": [
+    0.99997,
+    1.0002,
+    1.000144
+  ],
+  "doc_l2_norms": [
+    1.000007,
+    1.000013,
+    1.000034
+  ],
+  "vram_after_load_mb": 292.63,
+  "vram_stats": {
+    "allocated_mb": 301.76,
+    "reserved_mb": 692.0,
+    "peak_mb": 664.39
+  },
+  "single_query_latency_ms": 22.81,
+  "single_doc_latency_ms": 10.7,
+  "throughput_docs_per_sec": 219.57,
+  "queries": [
+    "Что такое дескрипционная логика?",
+    "Чем отличается модальная логика от классической?",
+    "Какой рецепт борща со свёклой?"
+  ],
+  "docs": [
+    "Дескрипционные логики представляют собой разрешимые фрагменты логики предикатов первого порядка, служащие основой онтологий OWL 2.",
+    "Модальная логика добавляет операторы необходимости и возможности, интерпретируемые на шкалах Крипке с возможными мирами.",
+    "Фреймы Минского описывают стереотипные ситуации в виде набора слотов и присоединённых процедур (демонов)."
+  ],
+  "similarity_matrix": [
+    [
+      0.619700014591217,
+      0.38370001316070557,
+      0.2833000123500824
+    ],
+    [
+      0.2791999876499176,
+      0.5238999724388123,
+      0.18539999425411224
+    ],
+    [
+      0.03139999881386757,
+      -0.027699999511241913,
+      0.07880000025033951
+    ]
+  ],
+  "sim_diag_with_prompt": [
+    0.6197,
+    0.5239,
+    0.0788
+  ],
+  "sim_diag_without_prompt": [
+    0.6383,
+    0.5264,
+    0.1042
+  ]
+}

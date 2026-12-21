@@ -1,0 +1,62 @@
+project:
+  name: "RAG: Современная логика и представление знаний"
+  seed: 42
+  language: "ru"
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  models_dir: "models"
+  indexes_dir: "indexes"
+  figures_dir: "reports/figures"
+  results_dir: "reports/results"
+
+embedding:
+  repo_id: "Quakeer444/Kasya-embed-150M"
+  local_dir: "models/kasya-embed-150m"
+  max_seq_length: 2048
+  embedding_dim: 768
+  batch_size: 16
+  device: "auto"            # auto | cuda | cpu
+  dtype: "fp16"             # fp16 | bf16 | fp32 (fp16/bf16 on CUDA, fp32 on CPU)
+  normalize_embeddings: true
+  query_prompt_name: "query"
+  query_prompt: "Instruct: Given a query, retrieve relevant passages\nQuery: "
+  document_prompt: ""
+
+chunking:
+  chunk_size: 600           # characters
+  chunk_overlap: 120        # characters
+  min_chunk_length: 60      # discard tiny trailing fragments
+
+retrieval:
+  top_k: 5
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  hybrid_strategy: "rrf"    # rrf | linear
+  hybrid_alpha: 0.65        # weight for dense in linear fusion
+  rrf_k: 60
+  use_reranking: true
+
+hallucination_guard:
+  similarity_threshold: 0.45   # will be tuned on validation split
+  min_mean_top_similarity: 0.32
+  min_context_chars: 80
+  min_lexical_overlap: 0.12
+  min_answer_grounding: 0.20
+  abstention_text: "Не знаю"
+
+generation:
+  enabled: true
+  backend: "extractive"     # transformers | llama_cpp | extractive
+  model_id: "Qwen/Qwen2.5-1.5B-Instruct"
+  gguf_path: "models/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+  load_in_4bit: true
+  max_new_tokens: 320
+  temperature: 0.0
+  system_prompt: >-
+    Ты — система ответов по базе знаний. Используй исключительно предоставленный контекст.
+    Не используй внешние знания для дополнения отсутствующей информации.
+    Если ответ не подтверждается контекстом, ответь строго: "Не знаю".
+    Не выдумывай факты, цитаты и источники.
+    Для каждого существенного утверждения указывай документ и страницу, из которых получена информация.

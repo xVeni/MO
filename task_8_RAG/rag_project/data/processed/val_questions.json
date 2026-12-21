@@ -1,0 +1,65 @@
+[
+  {
+    "id": "val_01",
+    "question": "Какие логические связки входят в алфавит логики высказываний?",
+    "is_answerable": true,
+    "expected_sources": ["01_formal_logics.md", "course_summary_logic.pdf"],
+    "expected_keywords": ["отрицание", "конъюнкц", "дизъюнкц", "импликац"]
+  },
+  {
+    "id": "val_02",
+    "question": "Что утверждает теорема Гёделя о полноте логики предикатов?",
+    "is_answerable": true,
+    "expected_sources": ["01_formal_logics.md"],
+    "expected_keywords": ["общезначим", "выводим", "1930"]
+  },
+  {
+    "id": "val_03",
+    "question": "Какие свойства отношения достижимости определяют систему S5?",
+    "is_answerable": true,
+    "expected_sources": ["02_nonclassical_logics.md"],
+    "expected_keywords": ["рефлексив", "транзитив", "симметрич"]
+  },
+  {
+    "id": "val_04",
+    "question": "Что означает отношение part-of в семантической сети?",
+    "is_answerable": true,
+    "expected_sources": ["03_knowledge_representation.txt"],
+    "expected_keywords": ["часть", "целое", "мероним"]
+  },
+  {
+    "id": "val_05",
+    "question": "Из каких двух частей состоит база знаний в дескрипционной логике?",
+    "is_answerable": true,
+    "expected_sources": ["04_ontologies_and_dl.md"],
+    "expected_keywords": ["tbox", "abox"]
+  },
+  {
+    "id": "val_06",
+    "question": "Какие методы векторных вложений применяются для графов знаний?",
+    "is_answerable": true,
+    "expected_sources": ["05_knowledge_graphs_and_rag.md"],
+    "expected_keywords": ["transe", "rotate", "complex"]
+  },
+  {
+    "id": "val_07",
+    "question": "Какая средняя температура поверхности на планете Марс зимой?",
+    "is_answerable": false,
+    "expected_sources": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "val_08",
+    "question": "Кто стал чемпионом мира по футболу в 2018 году?",
+    "is_answerable": false,
+    "expected_sources": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "val_09",
+    "question": "Какой рецепт классического борща со свёклой и пампушками?",
+    "is_answerable": false,
+    "expected_sources": [],
+    "expected_keywords": []
+  }
+]

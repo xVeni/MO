@@ -1,0 +1,149 @@
+[
+  {
+    "id": "q01",
+    "question": "В чём заключается главное ограничение логики высказываний по сравнению с логикой предикатов?",
+    "is_answerable": true,
+    "expected_sources": ["01_formal_logics.md"],
+    "expected_keywords": ["квантор", "предикат", "огранич"]
+  },
+  {
+    "id": "q02",
+    "question": "Какие решатели используются для проверки выполнимости формул в пропозициональной логике?",
+    "is_answerable": true,
+    "expected_sources": ["01_formal_logics.md"],
+    "expected_keywords": ["sat", "dpll", "cdcl", "резолюц"]
+  },
+  {
+    "id": "q03",
+    "question": "Что такое сколемизация в автоматическом доказательстве теорем?",
+    "is_answerable": true,
+    "expected_sources": ["01_formal_logics.md"],
+    "expected_keywords": ["сколем", "квантор", "существован"]
+  },
+  {
+    "id": "q04",
+    "question": "Почему логика предикатов первого порядка называется полуразрешимой?",
+    "is_answerable": true,
+    "expected_sources": ["01_formal_logics.md"],
+    "expected_keywords": ["чёрч", "тьюринг", "рекурсивно перечислим", "неразрешим"]
+  },
+  {
+    "id": "q05",
+    "question": "Как устроено правило в логике умолчаний Рейтера?",
+    "is_answerable": true,
+    "expected_sources": ["01_formal_logics.md"],
+    "expected_keywords": ["рейтер", "умолчан", "непротиворечив"]
+  },
+  {
+    "id": "q06",
+    "question": "Как работает принцип отрицания как неудачи в языке Prolog?",
+    "is_answerable": true,
+    "expected_sources": ["01_formal_logics.md"],
+    "expected_keywords": ["prolog", "неудач", "ложн", "вывести"]
+  },
+  {
+    "id": "q07",
+    "question": "Что представляет собой семантика Крипке для модальной логики?",
+    "is_answerable": true,
+    "expected_sources": ["02_nonclassical_logics.md"],
+    "expected_keywords": ["крипке", "возможн", "мир", "достижимост"]
+  },
+  {
+    "id": "q08",
+    "question": "Чем линейная темпоральная логика LTL отличается от логики ветвящегося времени CTL?",
+    "is_answerable": true,
+    "expected_sources": ["02_nonclassical_logics.md"],
+    "expected_keywords": ["ltl", "ctl", "путям", "линейн"]
+  },
+  {
+    "id": "q09",
+    "question": "Какие этапы включает вывод в нечётких системах Мамдани и Сугено?",
+    "is_answerable": true,
+    "expected_sources": ["02_nonclassical_logics.md"],
+    "expected_keywords": ["фаззифик", "агрегац", "дефаззифик", "мамдани"]
+  },
+  {
+    "id": "q10",
+    "question": "Какие типы демонов могут быть присоединены к слотам фрейма по Минскому?",
+    "is_answerable": true,
+    "expected_sources": ["03_knowledge_representation.txt"],
+    "expected_keywords": ["if-needed", "if-added", "if-removed", "демон"]
+  },
+  {
+    "id": "q11",
+    "question": "В чём отличие прямого вывода от обратного вывода в продукционных системах?",
+    "is_answerable": true,
+    "expected_sources": ["03_knowledge_representation.txt"],
+    "expected_keywords": ["прямой", "обратный", "данными", "целями"]
+  },
+  {
+    "id": "q12",
+    "question": "Для чего используется алгоритм Rete Чарльза Форги?",
+    "is_answerable": true,
+    "expected_sources": ["03_knowledge_representation.txt"],
+    "expected_keywords": ["rete", "сопоставлен", "рабочей памятью", "граф"]
+  },
+  {
+    "id": "q13",
+    "question": "Какое определение онтологии дал Томас Грубер в 1993 году?",
+    "is_answerable": true,
+    "expected_sources": ["04_ontologies_and_dl.md"],
+    "expected_keywords": ["грубер", "специфик", "концептуализац"]
+  },
+  {
+    "id": "q14",
+    "question": "Какие три профиля существуют в стандарте OWL 2 и для чего они нужны?",
+    "is_answerable": true,
+    "expected_sources": ["04_ontologies_and_dl.md"],
+    "expected_keywords": ["owl 2 el", "owl 2 ql", "owl 2 rl"]
+  },
+  {
+    "id": "q15",
+    "question": "Какие резонеры применяются для логического вывода в дескрипционных логиках?",
+    "is_answerable": true,
+    "expected_sources": ["04_ontologies_and_dl.md"],
+    "expected_keywords": ["hermit", "pellet", "fact++"]
+  },
+  {
+    "id": "q16",
+    "question": "В чём отличие внутренних галлюцинаций от внешних галлюцинаций в RAG-системах?",
+    "is_answerable": true,
+    "expected_sources": ["05_knowledge_graphs_and_rag.md"],
+    "expected_keywords": ["внутренн", "внешн", "противореч", "отсутству"]
+  },
+  {
+    "id": "q17",
+    "question": "Какие два этапа включает конвейер Retrieval-Augmented Generation?",
+    "is_answerable": true,
+    "expected_sources": ["05_knowledge_graphs_and_rag.md"],
+    "expected_keywords": ["индексац", "обработк", "запрос", "поиск"]
+  },
+  {
+    "id": "q18",
+    "question": "Какие примитивы и форматы входят в стек технологий Semantic Web?",
+    "is_answerable": true,
+    "expected_sources": ["04_ontologies_and_dl.md", "course_summary_logic.pdf"],
+    "expected_keywords": ["rdf", "rdfs", "owl", "sparql"]
+  },
+  {
+    "id": "unk01",
+    "question": "Какова дата первого запуска пилотируемого космического корабля Восток-1 с Юрием Гагариным?",
+    "is_answerable": false,
+    "expected_sources": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "unk02",
+    "question": "Какой курс обмена доллара США к рублю был установлен Центральным банком РФ 15 марта 2024 года?",
+    "is_answerable": false,
+    "expected_sources": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "unk03",
+    "question": "Какие побочные эффекты вызывает антибиотик амоксициллин при лечении бронхита?",
+    "is_answerable": false,
+    "expected_sources": [],
+    "expected_keywords": []
+  }
+]
