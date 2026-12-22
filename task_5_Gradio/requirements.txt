@@ -1,0 +1,6 @@
+gradio==5.23.1
+scikit-learn==1.6.1
+joblib==1.4.2
+matplotlib==3.10.1
+numpy==2.2.3
+seaborn==0.13.2

@@ -1,0 +1,32 @@
+{
+  "model_file": "LinReg_house_price_4.pkl",
+  "sklearn_version": "1.10.0",
+  "pickle_protocol": 5,
+  "target": "price_ln",
+  "features": [
+    "bedrooms",
+    "view",
+    "grade",
+    "sqft_above"
+  ],
+  "coefficients": {
+    "bedrooms": 0.04127839554720367,
+    "view": 0.14133220144897538,
+    "grade": 0.2373446200910464,
+    "sqft_above": 7.452681280065154e-05
+  },
+  "intercept": 10.917615637758782,
+  "r2_cv5_mean": 0.5313645288387845,
+  "r2_cv5_scores": [
+    0.49231018220711087,
+    0.5157771432556857,
+    0.5435492439548985,
+    0.5535461478787331,
+    0.5516399268974941
+  ],
+  "train_metrics": {
+    "r2": 0.5335474280344008,
+    "mae": 0.28656617818424,
+    "mse": 0.1277296585570212
+  }
+}
